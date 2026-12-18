@@ -1,0 +1,45 @@
+{
+  "referenceDate": "2026-12-18",
+  "units": [
+    {
+      "name": "Apt 101",
+      "rent": 1850,
+      "paid": 1850,
+      "dueDay": 10,
+      "repairs": []
+    },
+    {
+      "name": "Apt 102",
+      "rent": 1200,
+      "paid": 600,
+      "dueDay": 10,
+      "repairs": [
+        {
+          "description": "Leaking faucet",
+          "cost": 240,
+          "urgent": true
+        }
+      ]
+    },
+    {
+      "name": "House B",
+      "rent": 2400,
+      "paid": 2400,
+      "dueDay": 5,
+      "repairs": [
+        {
+          "description": "Roof patch",
+          "cost": 780
+        }
+      ],
+      "noticeInDays": 45
+    },
+    {
+      "name": "Studio C",
+      "rent": 950,
+      "paid": 0,
+      "dueDay": 15,
+      "noticeInDays": 12
+    }
+  ]
+}
